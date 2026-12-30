@@ -51,7 +51,7 @@ html {
     }
 
     .page {
-        @apply flex min-h-screen flex-col justify-center items-center;
+        @apply flex min-h-screen flex-col items-center justify-start px-4;
         background-color: var(--color-beige);
         color: var(--color-green);
     }
@@ -79,26 +79,23 @@ html {
         color: var(--color-green);
     }
 
-    .title {
-        @apply text-5xl font-bold sm:items-center sm:w-7/12 w-8/12;
-    }
-
     .title2 {
         @apply text-4xl font-bold mt-8 mb-6;
     }
 
     .description {
-        @apply text-base leading-relaxed items-center mt-3 justify-center text-left sm:w-7/12 w-8/12;
+        @apply mt-3 mb-4 w-full max-w-3xl text-base leading-relaxed md:text-lg;
+        color: var(--color-green);
     }
 
     .resume-button {
-        @apply text-center p-2 sm:w-7/12 w-10/12 mb-4 font-semibold rounded;
+        @apply mb-4 w-full max-w-3xl rounded p-2 text-center font-semibold;
         color: var(--color-beige);
         background: linear-gradient(to top left, var(--gradient-button-start), var(--gradient-button-end));
     }
 
     .all-li {
-        @apply sm:w-7/12 w-10/12;
+        @apply w-full max-w-3xl;
     }
 
     .listed-item {
@@ -141,10 +138,6 @@ html {
 }
 
 
-    .page {
-        @apply flex flex-col items-center justify-start bg-[var(--color-beige)] text-[var(--color-green)];
-    }
-
     .surround {
         @apply pt-6 pb-2 md:py-12;
     }
@@ -154,15 +147,6 @@ html {
         @apply rounded w-48 h-48 md:w-64 md:h-64 object-cover;
     }
     .title {
-        @apply text-4xl md:text-5xl font-bold mt-6 mb-4 text-center;
-    }
-    .gradient-text {
-        background-image: linear-gradient(to bottom, #617dd2, #0a1975);
-        background-clip: text;
-        color: transparent;
-    }
-    .description {
-        @apply text-base md:text-lg leading-relaxed text-left md:text-left max-w-3xl mb-4 px-4;
-        color: var(--color-green);
+        @apply mt-6 mb-4 w-full max-w-3xl text-center text-4xl font-bold md:text-5xl;
     }
 }
